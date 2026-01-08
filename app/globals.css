@@ -70,6 +70,10 @@
   * {
     @apply border-border !scroll-smooth;
   }
+  html,
+  body {
+    @apply bg-background text-foreground overflow-x-hidden;
+  }
   body {
     @apply bg-background text-foreground;
   }
