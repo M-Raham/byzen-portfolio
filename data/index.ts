@@ -173,29 +173,29 @@ export const companies = [
 export const workExperience = [
   {
     id: 1,
-    title: "Frontend Engineer Intern",
-    desc: "Assisted in the development of a web-based platform using React.js, enhancing interactivity.",
+    title: "Web Strategy & Performance",
+    desc: "Planned and executed high-performing web solutions focused on conversions, scalability, and long-term growth.",
     className: "md:col-span-2",
     thumbnail: "/exp1.svg",
   },
   {
     id: 2,
-    title: "Mobile App Dev - JSM Tech",
-    desc: "Designed and developed mobile app for both iOS & Android platforms using React Native.",
+    title: "Landing Page Specialist",
+    desc: "Built conversion-focused landing pages optimized for lead generation, performance, and user experience.",
     className: "md:col-span-2", // change to md:col-span-2
     thumbnail: "/exp2.svg",
   },
   {
     id: 3,
-    title: "Freelance App Dev Project",
-    desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
+    title: "Automation & CRM Solutions",
+    desc: "Implemented automation systems and CRM workflows to streamline operations and improve client efficiency.",
     className: "md:col-span-2", // change to md:col-span-2
     thumbnail: "/exp3.svg",
   },
   {
     id: 4,
-    title: "Lead Frontend Developer",
-    desc: "Developed and maintained user-facing features using modern frontend technologies.",
+    title: "Custom Web Solutions",
+    desc: "Delivered tailored websites and management systems aligned with business goals and growth strategies.",
     className: "md:col-span-2",
     thumbnail: "/exp4.svg",
   },
@@ -205,13 +205,16 @@ export const socialMedia = [
   {
     id: 1,
     img: "/insta.svg",
+    link: "https://instagram.com/byzensolutions",
   },
   {
     id: 2,
     img: "/facebook.svg",
+    link: "https://facebook.com/byzensolutions",
   },
   {
     id: 3,
     img: "/link.svg",
+    link: "https://www.linkedin.com/company/byzen-solutions/",
   },
 ];

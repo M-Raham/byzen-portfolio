@@ -57,7 +57,8 @@ const Hero = () => {
           />
 
           <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-xl">
-            We’re a performance-driven web agency building high-converting landing pages and automation-powered web solutions.
+            We’re a performance driven web agency building high-converting
+            landing pages and automation powered web solutions.
           </p>
 
           <a href="#about">
